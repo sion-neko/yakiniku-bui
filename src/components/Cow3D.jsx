@@ -68,11 +68,11 @@ const ExtrudedPart = ({ part, isSelected, onSelect }) => {
                 ]}
             />
             <meshStandardMaterial
-                color={isSelected ? '#d4af37' : hovered ? '#555' : '#2a2a2a'}
+                color={isSelected ? '#d4af37' : hovered ? '#888' : '#555'}
                 emissive={isSelected ? '#d4af37' : '#000'}
                 emissiveIntensity={isSelected ? 0.5 : 0}
-                roughness={0.3}
-                metalness={0.8}
+                roughness={0.4}
+                metalness={0.6}
             />
         </mesh>
     );
@@ -80,7 +80,7 @@ const ExtrudedPart = ({ part, isSelected, onSelect }) => {
 
 const Cow3D = ({ onSelectPart, selectedPartId }) => {
     return (
-        <div className="w-full h-[600px] relative">
+        <div className="w-full h-full relative">
             <Canvas shadows dpr={[1, 2]}>
                 <PerspectiveCamera makeDefault position={[0, 0, 600]} fov={50} />
                 <ambientLight intensity={1} />

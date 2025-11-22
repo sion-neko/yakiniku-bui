@@ -25,7 +25,7 @@ function App() {
         <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-[#8b0000] rounded-full blur-[150px] opacity-10"></div>
       </div>
 
-      <main className="relative z-10 container mx-auto px-4 py-8 h-screen flex flex-col">
+      <main className="relative z-10 w-full h-screen flex flex-col px-4 py-8">
         <header className="text-center mb-4 flex-shrink-0">
           <motion.h1
             initial={{ y: -20, opacity: 0 }}
@@ -44,25 +44,40 @@ function App() {
           </motion.p>
         </header>
 
-        <div className="flex-1 flex items-center justify-center relative w-full h-full">
-          <Cow3D
-            onSelectPart={handleSelectPart}
-            selectedPartId={selectedPartId}
-          />
+        <div
+          className="flex-1 flex flex-row items-stretch justify-center relative w-full h-full gap-6 overflow-hidden"
+          style={{ display: 'flex', flexDirection: 'row' }}
+        >
+          {/* Left Side: 3D Model */}
+          <div
+            className="flex-1 relative bg-black/20 rounded-2xl border border-white/5 overflow-hidden min-w-0"
+            style={{ width: '50%' }}
+          >
+            <Cow3D
+              onSelectPart={handleSelectPart}
+              selectedPartId={selectedPartId}
+            />
 
-          <PartDetail part={selectedPart} onClose={handleCloseDetail} />
+            {/* Instruction overlay within the 3D area */}
+            {!selectedPartId && (
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 1, duration: 1 }}
+                className="absolute bottom-4 left-1/2 transform -translate-x-1/2 text-gray-500 text-sm font-light tracking-widest pointer-events-none"
+              >
+                部位を選択してください
+              </motion.div>
+            )}
+          </div>
 
-          {/* Floating instruction if nothing selected */}
-          {!selectedPartId && (
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 1, duration: 1 }}
-              className="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-gray-500 text-sm font-light tracking-widest pointer-events-none"
-            >
-              部位を選択してください
-            </motion.div>
-          )}
+          {/* Right Side: Detail Panel */}
+          <div
+            className="flex-1 min-w-0 h-full"
+            style={{ width: '50%' }}
+          >
+            <PartDetail part={selectedPart} onClose={handleCloseDetail} />
+          </div>
         </div>
       </main>
     </div>
