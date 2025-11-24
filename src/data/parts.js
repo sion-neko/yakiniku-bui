@@ -9,7 +9,7 @@ export const meatParts = [
     fatLevel: 2, // 1-5 scale
     redMeatLevel: 4,
     position: { x: 80, y: 40 }, // Approximate position for labels/markers
-    image: "/images/tan.png",
+    image: "images/tan.png",
     d: 'M60,180 Q50,170 60,160 Q80,150 100,155 L110,180 Q90,190 60,180 Z',
   },
   {
@@ -22,7 +22,7 @@ export const meatParts = [
     fatLevel: 5,
     redMeatLevel: 2,
     position: { x: 45, y: 55 },
-    image: "/images/kalbi.png",
+    image: "images/kalbi.png",
     d: 'M230,240 L360,220 L350,320 Q280,330 240,300 Z',
   },
   {
@@ -35,7 +35,7 @@ export const meatParts = [
     fatLevel: 3,
     redMeatLevel: 4,
     position: { x: 40, y: 30 },
-    image: "/images/rousu.png",
+    image: "images/rousu.png",
     d: 'M240,160 L350,155 L360,220 L230,240 Z',
   },
   {
@@ -48,7 +48,7 @@ export const meatParts = [
     fatLevel: 5,
     redMeatLevel: 3,
     position: { x: 30, y: 30 },
-    image: "/images/sirloin.png",
+    image: "images/sirloin.png",
     d: 'M350,155 L480,150 L490,230 L360,220 Z',
   },
   {
@@ -61,7 +61,7 @@ export const meatParts = [
     fatLevel: 1,
     redMeatLevel: 5,
     position: { x: 35, y: 40 },
-    image: "/images/hire.png",
+    image: "images/hire.png",
     d: 'M370,230 L470,235 L460,255 L380,250 Z',
   },
   {
@@ -74,7 +74,7 @@ export const meatParts = [
     fatLevel: 3,
     redMeatLevel: 4,
     position: { x: 50, y: 60 },
-    image: "/images/kalbi.png", // Fallback to Kalbi for now
+    image: "images/kalbi.png", // Fallback to Kalbi for now
     d: 'M360,220 L490,230 L480,280 L350,320 Z',
   },
   {
@@ -87,7 +87,7 @@ export const meatParts = [
     fatLevel: 4,
     redMeatLevel: 3,
     position: { x: 60, y: 45 },
-    image: "/images/misuji.png",
+    image: "images/misuji.png",
     d: 'M180,160 Q220,150 240,160 L230,240 Q190,230 170,200 Z',
   },
   {
@@ -100,7 +100,7 @@ export const meatParts = [
     fatLevel: 3,
     redMeatLevel: 4,
     position: { x: 15, y: 35 },
-    image: "/images/sirloin.png", // Fallback to Sirloin for now
+    image: "images/sirloin.png", // Fallback to Sirloin for now
     d: 'M480,150 Q550,155 580,190 Q590,240 560,260 L490,230 Z',
   },
   {
@@ -113,7 +113,7 @@ export const meatParts = [
     fatLevel: 5,
     redMeatLevel: 1,
     position: { x: 25, y: 65 },
-    image: "/images/misuji.png", // Fallback to Misuji (texture) for now
+    image: "images/misuji.png", // Fallback to Misuji (texture) for now
     d: 'M480,280 L560,260 Q550,320 500,340 L450,330 Z',
   }
 ];

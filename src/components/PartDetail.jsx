@@ -40,7 +40,7 @@ const PartDetail = ({ part, onClose }) => {
                                     style={{ width: '100px', height: '100px', minWidth: '100px', minHeight: '100px', maxWidth: '100px', maxHeight: '100px' }}
                                 >
                                     <img
-                                        src={part.image}
+                                        src={import.meta.env.BASE_URL + part.image}
                                         alt={part.name}
                                         className="object-cover"
                                         style={{ width: '100px', height: '100px' }}
